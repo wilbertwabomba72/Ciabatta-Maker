@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ciabatta Maker - Kids Cooking Game</title>
+  <meta name="description" content="Ciabatta Maker is a cheerful kids cooking game where players choose ingredients, shape dough, bake at the right heat, and plate fresh ciabatta.">
+  <style>
+    :root {
+      color-scheme: light;
+      --wood: #f4bf72;
+      --bread: #8a4d25;
+      --tomato: #e64a35;
+      --leaf: #3f9654;
+      --cream: #fff4d6;
+      --ink: #3c271a;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: var(--ink);
+      background: linear-gradient(180deg, #fff7df 0%, #ffe3a7 100%);
+      line-height: 1.55;
+    }
+    header {
+      min-height: 78vh;
+      display: grid;
+      place-items: center;
+      padding: 48px 22px;
+      background:
+        radial-gradient(circle at 20% 20%, rgba(255,255,255,.78), transparent 28%),
+        linear-gradient(135deg, #ffe8ad, #f8c678 52%, #f3a65a);
+    }
+    .hero {
+      width: min(980px, 100%);
+      display: grid;
+      grid-template-columns: 1fr 320px;
+      gap: 42px;
+      align-items: center;
+    }
+    h1 {
+      margin: 0 0 12px;
+      font-size: clamp(42px, 8vw, 78px);
+      line-height: .95;
+      letter-spacing: 0;
+    }
+    .tagline {
+      font-size: clamp(20px, 3vw, 30px);
+      color: var(--leaf);
+      font-weight: 800;
+      margin: 0 0 22px;
+    }
+    .lead {
+      font-size: 19px;
+      max-width: 620px;
+      margin: 0 0 28px;
+    }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 12px 18px;
+      border-radius: 8px;
+      background: var(--tomato);
+      color: white;
+      font-weight: 800;
+      text-decoration: none;
+      box-shadow: 0 8px 0 rgba(91,44,20,.22);
+    }
+    .phone {
+      width: 100%;
+      aspect-ratio: 9 / 19.5;
+      border-radius: 42px;
+      border: 10px solid #211713;
+      background: #f4bd72;
+      box-shadow: 0 28px 60px rgba(71, 39, 17, .25);
+      overflow: hidden;
+      display: grid;
+      place-items: center;
+      padding: 18px;
+    }
+    .ciabatta {
+      width: 92%;
+      aspect-ratio: 1 / 1;
+      border-radius: 20%;
+      background:
+        radial-gradient(circle at 35% 35%, #fff7d5 0 7%, transparent 8%),
+        radial-gradient(circle at 65% 60%, #fff7d5 0 8%, transparent 9%),
+        radial-gradient(circle at 32% 68%, #ee442c 0 8%, transparent 9%),
+        radial-gradient(circle at 62% 30%, #ee442c 0 7%, transparent 8%),
+        linear-gradient(135deg, #ffe9a4, #eeb257);
+      border: 5px solid #bd6d22;
+      position: relative;
+    }
+    .ciabatta::after {
+      content: "";
+      position: absolute;
+      inset: 18%;
+      background:
+        linear-gradient(35deg, transparent 20%, #49a64f 22% 30%, transparent 32%),
+        linear-gradient(145deg, transparent 15%, #61b948 17% 26%, transparent 28%),
+        linear-gradient(75deg, transparent 32%, #3f9654 35% 43%, transparent 45%);
+      border-radius: 40%;
+    }
+    main { padding: 52px 22px; }
+    section {
+      width: min(980px, 100%);
+      margin: 0 auto 52px;
+    }
+    h2 {
+      font-size: clamp(28px, 4vw, 42px);
+      margin: 0 0 18px;
+    }
+    .features {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+    .feature {
+      background: rgba(255,255,255,.58);
+      border: 2px solid rgba(123,72,31,.16);
+      border-radius: 8px;
+      padding: 20px;
+    }
+    .feature h3 { margin: 0 0 8px; font-size: 20px; }
+    footer {
+      padding: 28px 22px 46px;
+      text-align: center;
+      color: rgba(60,39,26,.72);
+    }
+    footer a { color: var(--bread); font-weight: 700; }
+    @media (max-width: 760px) {
+      .hero { grid-template-columns: 1fr; }
+      .phone { width: min(290px, 100%); margin: 0 auto; }
+      .features { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="hero">
+      <div>
+        <h1>Ciabatta Maker</h1>
+        <p class="tagline">Kids Cooking Game</p>
+        <p class="lead">Pick the right ingredients, prepare tasty toppings, shape soft dough, control the oven heat, and plate a fresh ciabatta in a colorful cooking adventure.</p>
+        <a class="badge" href="#">Coming to the App Store</a>
+      </div>
+      <div class="phone" aria-label="Game preview">
+        <div class="ciabatta"></div>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section>
+      <h2>Cook Step by Step</h2>
+      <p>Ciabatta Maker turns bread making into short, friendly mini-games. Each level shows a different order, then challenges players to choose ingredients, cut vegetables, shape the dough, bake with the right temperature, and finish with a plated ciabatta.</p>
+    </section>
+    <section class="features" aria-label="Game features">
+      <article class="feature">
+        <h3>30 Levels</h3>
+        <p>Orders gradually become more challenging with more ingredients and multiple ciabattas to complete.</p>
+      </article>
+      <article class="feature">
+        <h3>Hands-on Play</h3>
+        <p>Tap, drag, slice, stretch, and time the oven heat through approachable cooking actions.</p>
+      </article>
+      <article class="feature">
+        <h3>Friendly Progress</h3>
+        <p>Stars, unlocked recipes, and saved progress make it easy to return and keep cooking.</p>
+      </article>
+    </section>
+  </main>
+  <footer>
+    <p>© 2026 Ciabatta Maker. All rights reserved. <a href="privacy.html">Privacy Policy</a></p>
+  </footer>
+</body>
+</html>
